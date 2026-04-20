@@ -1,0 +1,99 @@
+.banner {
+  position: relative;
+  .banner {
+  min-height: 85vh;
+  padding-bottom: 120px;
+}
+  color: white;
+  background-size: cover;
+  background-position: center center;
+}
+
+/* LEFT GRADIENT */
+.banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(20,20,20,0.95) 0%,
+    rgba(20,20,20,0.6) 40%,
+    transparent 100%
+  );
+  z-index: 0;
+}
+
+/* BOTTOM GRADIENT */
+.banner::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 300px;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(20,20,20,0.7),
+    #141414
+  );
+}
+
+.banner_contents {
+  position: relative;
+  z-index: 1;
+  margin-left: 60px;
+  padding-top: 180px;
+  padding-bottom: 40px;
+  max-width: 650px;
+}
+
+.banner_title {
+  font-size: 3.8rem;
+  font-weight: 900;
+  max-width: 700px;
+  text-shadow: 0 4px 15px rgba(0,0,0,0.8);
+}
+
+.banner_buttons {
+  margin-top: 20px;
+}
+
+.banner_button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 28px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  background-color: rgba(51,51,51,0.6);
+  color: white;
+  margin-right: 10px;
+  transition: all 0.3s ease;
+}
+
+.banner_button:first-child {
+  background-color: white;
+  color: black;
+}
+
+.banner_button:first-child:hover {
+  background-color: #e6e6e6;
+}
+
+.banner_button:hover {
+  background-color: rgba(255,255,255,0.3);
+}
+
+.banner_description {
+  max-width: 500px;
+  margin-top: 20px;
+  font-size: 1rem;
+  color: #e5e5e5;
+  line-height: 1.4;
+}
